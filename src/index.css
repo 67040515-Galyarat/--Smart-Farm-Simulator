@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Prompt", "Kanit", system-ui, sans-serif;
+  --font-sans: "Kanit", "Prompt", system-ui, sans-serif;
+  --color-farm-canvas: #F6F4EC;
+  --color-farm-surface: #FFFFFF;
+  --color-farm-sage: #E6F0DF;
+  --color-farm-sage-strong: #6A9A56;
+  --color-farm-forest: #2F4F2F;
+  --color-farm-soil: #8B6543;
+  --color-farm-soil-light: #EFE6D8;
+  --color-farm-amber: #D97706;
+  --color-farm-amber-hover: #B45309;
+  --color-farm-ink: #2B3328;
+  --color-farm-muted: #5F695B;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html, body {
+  font-family: var(--font-sans);
+  background-color: var(--color-farm-canvas);
+  color: var(--color-farm-ink);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes floatUp {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 8px) scale(0.88);
+  }
+  20% {
+    opacity: 1;
+    transform: translate(-50%, -6px) scale(1.06);
+  }
+  80% {
+    opacity: 1;
+    transform: translate(-50%, -34px) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -52px) scale(0.95);
+  }
+}
+
+@keyframes popIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.94) translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes softSway {
+  0%, 100% {
+    transform: rotate(-1.5deg) translateY(0);
+  }
+  50% {
+    transform: rotate(1.5deg) translateY(-2px);
+  }
+}
+
+@keyframes harvestPulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.045);
+  }
+}
+
+@keyframes cashBounce {
+  0% { transform: scale(1); }
+  30% { transform: scale(1.12); }
+  65% { transform: scale(0.96); }
+  100% { transform: scale(1); }
+}
+
+.animate-float-up {
+  animation: floatUp 1.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-pop-in {
+  animation: popIn 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-soft-sway {
+  animation: softSway 3.4s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+.animate-harvest-pulse {
+  animation: harvestPulse 1.8s ease-in-out infinite;
+}
+
+.animate-cash-bounce {
+  animation: cashBounce 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-up,
+  .animate-pop-in,
+  .animate-soft-sway,
+  .animate-harvest-pulse,
+  .animate-cash-bounce {
+    animation: none !important;
+  }
+}

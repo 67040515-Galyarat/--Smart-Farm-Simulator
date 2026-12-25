@@ -1,0 +1,6 @@
+{
+  "name": "ไร่พอเพียง - Farm Econ Sim",
+  "description": "เกมจำลองการบริหารฟาร์มขนาดเล็ก 12 เดือน เรียนรู้การวางแผนเพาะปลูก จัดการต้นทุน และรับมือความเสี่ยงตลาด",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
